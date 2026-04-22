@@ -32,3 +32,4 @@ D:\EjemploJueves\EjemploJueves\obj\Debug\net10.0\refint\EjemploJueves.dll
 D:\EjemploJueves\EjemploJueves\obj\Debug\net10.0\EjemploJueves.pdb
 D:\EjemploJueves\EjemploJueves\obj\Debug\net10.0\EjemploJueves.genruntimeconfig.cache
 D:\EjemploJueves\EjemploJueves\obj\Debug\net10.0\ref\EjemploJueves.dll
+D:\EjemploJueves\EjemploJueves\obj\Debug\net10.0\EjemploJueves.sourcelink.json
