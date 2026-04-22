@@ -13,10 +13,22 @@ namespace EjemploJueves.Controllers
         }
         
         [HttpPost]
-        public decimal Restar(decimal a, decimal b)
+        public decimal Restar(decimal a, decimal b, Number c)
         {
-            return a - b;
+            return a - b + (c.A - c.B);
         }
 
+        [HttpPut]
+        public decimal Multiplicar(decimal a, decimal b) {
+            return a * b;
+        }
+        // Modificar el metodo put y que recive un paramatro de clase number  y que poere apartir de ese objeto
+
+        [HttpDelete]
+        public decimal Delete(decimal a, decimal b)
+        {
+            return a * b /8;
+        }
+       
     }
 }
